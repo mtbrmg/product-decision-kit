@@ -1,0 +1,33 @@
+name: Task
+description: One actionable outcome with acceptance and kill criteria
+title: "[task] "
+labels: ["type: task"]
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: What will be true when this is done, in one sentence.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Numbers, links, or observations that justify this work.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How we will verify it worked.
+    validations:
+      required: true
+  - type: textarea
+    id: kill
+    attributes:
+      label: Kill criteria
+      description: The result that means we stop instead of continuing.
+    validations:
+      required: true
