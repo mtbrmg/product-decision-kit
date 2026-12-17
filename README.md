@@ -1,3 +1,5 @@
+![Product Decision Kit cover: decide before you build, English and Arabic templates by Mtbrmg](assets/cover.png)
+
 # Product Decision Kit
 
 Most product money is lost before code: the wrong thing gets built, fully, and nobody can say when to stop.
